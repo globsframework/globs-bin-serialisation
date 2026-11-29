@@ -126,7 +126,7 @@ Whichever path a JVM takes, the bytes are identical; `GeneratedCallerWriterTest`
 mvn -o test
 ```
 
-`CLAUDE.md` documents the wire format, the per-type reader/writer plans and the benchmark invocations.
+`AGENTS.md` documents the wire format, the per-type reader/writer plans and the benchmark invocations.
 
 ## License
 
