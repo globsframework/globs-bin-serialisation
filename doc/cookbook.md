@@ -26,7 +26,7 @@ Union fields also need a stable wire index per target type:
 
 ```java
 owner = builder.declareGlobUnionField("owner",
-        new Supplier[]{() -> Address.TYPE, () -> Company.TYPE},
+        List.of(() -> Address.TYPE, () -> Company.TYPE),
         FieldNumber.create(4),
         UnionType.create(UnionType.ChoiceType.create("Address", 1),
                          UnionType.ChoiceType.create("Company", 2)));
